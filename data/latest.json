@@ -8,8 +8,73 @@
   ],
   "days_back": 180,
   "fallback": false,
-  "paper_count": 187,
+  "paper_count": 189,
   "papers": [
+    {
+      "abs_url": "http://arxiv.org/abs/2611.36377v1",
+      "abstract": "Graphical user interface (GUI) agents automate tasks across desktop applications through a harness that mediates observations, actions, and interaction history. Despite growing emphasis on increasingly challenging GUI tasks and stable performance across heterogeneous harnesses, cross-harness robustness has yet to be systematically benchmarked. In this paper, we first reveal a Harness Tax: substantial performance degradation when a fixed model is switched from a customized harness to another. To investigate this sensitivity, we introduce $Harness^2$, a configurable and composable evaluation framework supporting 126 harness configurations across action interfaces, output protocols, and observation--history representations. We also propose the Harness Index (HI) to jointly summarize mean performance and cross-harness variability. Experiments with eight open-weight and closed-source models reveal model-specific interface preferences and lower mean scores under history compression. In an exploratory comparison on 55 fixed tasks, changing only the action interface produces score shifts exceeding 50 percentage points in opposite directions for two models, reversing their ranking. We further examine two mitigation strategies: validation feedback allows the model to recover from the vast majority of format errors within the retry limit, and supervised fine-tuning improves mean scores across all evaluated component settings. We hope these findings motivate evaluation and training across diverse harnesses as a step toward harness-agnostic GUI agents and reliable deployment.",
+      "arxiv_id": "2611.36377v1",
+      "authors": [
+        "Ji Zhao",
+        "Taiqiang Wu",
+        "Xinlei Yu",
+        "Caoyuan Ma",
+        "Haiyuan Wan",
+        "Wenzheng Chang",
+        "Hongyang Li",
+        "Shuai Dong",
+        "Wenpu Liu",
+        "Jinghao Zhang",
+        "Zheming Liang",
+        "Yuqi Xu",
+        "Ziyue Wang",
+        "Haowen Hou",
+        "Dianyi Wang",
+        "Jun Yu",
+        "Yufei Gu",
+        "Zeke Xie",
+        "Ngai Wong",
+        "Xuehui Wang",
+        "Yongfu Zhu",
+        "Jiaqi Wang",
+        "Wenqi Shao"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.36377v1",
+      "published": "2026-11-27T00:52:13+08:00",
+      "score": 8,
+      "summary_zh": null,
+      "title": "Harness Tax for GUI Agents",
+      "updated": "2026-11-27T00:52:13+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2611.36290v1",
+      "abstract": "Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill overhead, while generating reasoning and actions demands extensive decoding. We present SpecGUI, a training-free, plug-and-play framework that co-designs speculative decoding and visual token pruning for efficient GUI agent inference. First, to accelerate decoding, we observe a pronounced asymmetry in the decoding stage. The long, open-ended reasoning phase is hard to predict, whereas the short, structured action phase is easy to draft. To exploit this asymmetry, we propose Phase-Specialised Speculative Decoding, combining Survival-Guided Hybrid Drafting for reasoning with Schema-Constrained Decoding for actions. Second, to reduce the remaining prefill latency, we study the interaction between speculative decoding and visual token pruning. We find that acceptance length is more robust to pruning historical screenshots than the current one, and that drafter attention effectively highlights task-relevant regions. Motivated by this, we propose Drafter-Guided Historical Pruning to guide historical visual token pruning with drafter attention. We implement SpecGUI in SGLang and evaluate it across three GUI agents and two diffusion drafters. Phase-Specialised Speculative Decoding achieves up to $3.35\\times$ decoding speedup over autoregressive baselines. Drafter-Guided Historical Pruning prunes 90% of historical visual tokens while retaining 96.8% of baseline accuracy on average. Our work sets a new frontier for full-pipeline GUI agent acceleration.",
+      "arxiv_id": "2611.36290v1",
+      "authors": [
+        "Guanxi Lu",
+        "Young D. Kwon",
+        "Miles Williams",
+        "Stylianos I. Venieris"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.36290v1",
+      "published": "2026-11-26T23:56:36+08:00",
+      "score": 6,
+      "summary_zh": null,
+      "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
+      "updated": "2026-11-26T23:56:36+08:00"
+    },
     {
       "abs_url": "http://arxiv.org/abs/2611.34232v1",
       "abstract": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
@@ -5198,7 +5263,7 @@
       "updated": "2026-05-28T15:47:27+08:00"
     }
   ],
-  "report_date": "2026-11-29",
-  "run_paper_count": 7,
+  "report_date": "2026-11-30",
+  "run_paper_count": 9,
   "source_report_date": null
 }
