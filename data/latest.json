@@ -8,8 +8,99 @@
   ],
   "days_back": 180,
   "fallback": false,
-  "paper_count": 195,
+  "paper_count": 199,
   "papers": [
+    {
+      "abs_url": "http://arxiv.org/abs/2612.03359v1",
+      "abstract": "Industrial recommendation systems increasingly use LLM-generated content as input, but the generators are still trained primarily with language-level objectives that ignore the retrieval outcomes their content induces. Attributed conversions appear to provide the missing supervision, but each conversion reflects a specific interaction. The resulting signal is sparse and does not generalize across the broader candidate set. We propose Reinforcement Learning from Ecosystem Feedback (RLEF), which combines attributed conversions with qualified off-loop engagement and turns them into a rank-based reward over the serving candidate index. For mobile app advertising on a major platform, we post-train an LLM generator with on-policy rollouts scored by the frozen production encoder and serving-time candidate index, rewarding profiles that rank feedback targets ahead of hard-negative competitors. Across five independent offline runs, RLEF improves recall@200 by 10.6% over a strong reward-filtered distillation baseline. Reward-source controls show that ecosystem feedback supplies most of the gain, while evaluations with nine dense encoders show transfer beyond the training embedding space. We deployed in two stages. A first launch introduced the semantic-profile path with a zero-shot generator and lifted the App Ads topline metric by 2.1% and conversion rate by 1.0%. A follow-up launch of the RLEF-trained generator, with an updated candidate ordering, added a further 2.79% and 0.8%, respectively.",
+      "arxiv_id": "2612.03359v1",
+      "authors": [
+        "Ziwei Guan",
+        "Shivani Modi",
+        "Buyun Zhang",
+        "Liang Luo",
+        "Zhengyu Zhang",
+        "Jingjing Zhang",
+        "Tongyi Tang",
+        "Maksym Omelchenko",
+        "Abhinandan Kelgere Ramesh",
+        "Hongnan Wang",
+        "Wenqian Ye",
+        "Junlan Lu",
+        "Yang Cao",
+        "Pan Chen",
+        "Xinyue Zhu",
+        "Xiao Liu",
+        "Li Li",
+        "Liquan Huang",
+        "Aidong Zhang",
+        "Wenlin Chen",
+        "Qin Huang",
+        "Ellie Dingqiao Wen"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.03359v1",
+      "published": "2026-12-02T16:05:31+08:00",
+      "score": 3,
+      "summary_zh": null,
+      "title": "RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval",
+      "updated": "2026-12-02T16:05:31+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.02762v1",
+      "abstract": "Graphical user interface (GUI) agents often need precise visual details from screenshots observed many steps earlier. Retaining the full screenshot history preserves this evidence but increases attention costs, while truncating or downsampling history risks losing important visual information. We introduce SparseGUI, a learned query-aware sparse attention framework that accelerates GUI agents while retaining the full screenshot history at its original resolution. A lightweight indexer learns from a frozen agent's dense attention and selects context tokens for each decoding query and layer. We also construct a long-range visual-dependency benchmark containing 264 actions that require evidence from distant screenshots. On this benchmark, SparseGUI achieves 48.9% strict accuracy, matching full-history dense attention, compared with 9.8% for short history. It also achieves comparable accuracy on a general evaluation set and comparable mean task scores on OSWorld-Verified. Across five 100-step replays with EvoCUA-8B, SparseGUI achieves a $1.28\\times$ overall model-time speedup over shared steps and a $1.48\\times$ per-step model-time speedup at 160-196k context tokens, with a $1.84\\times$ decoding speedup. With optional KV offloading, SparseGUI completes 100-step replays at 24.3 GiB peak GPU memory, compared with 46.6 GiB for the GPU-resident dense baseline, which runs out of memory before completing all steps.",
+      "arxiv_id": "2612.02762v1",
+      "authors": [
+        "Qianran Ma",
+        "Xiao Liang",
+        "Lu Lu",
+        "Lyle Ungar"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.02762v1",
+      "published": "2026-12-02T05:00:08+08:00",
+      "score": 9,
+      "summary_zh": null,
+      "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "updated": "2026-12-02T05:00:08+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.02758v1",
+      "abstract": "Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight serving state exceeds static model weights in VRAM. Re-encoding full-frame screenshots can rapidly inflate prompts, consuming a substantial portion of the context window within only a few steps. Compute is duty-cycled, with brief saturation bursts separated by multi-second idle gaps. We also derive a trace-level taxonomy of agent failure modes. Motivated by these findings, we build AgOS, an OS-integrated system pairing a 2B CUA with NPU intent routing and vector task memory, and evaluate it on a separate 30-task suite (300 trials) on a consumer AI PC. AgOS raises task success rate from 57$\\%$ to 71$\\%$ while cutting VLM calls by 2.0x, tokens by 2.3x, and latency by 1.8x. These results advocate for evaluating on-device agents on memory, context, and latency traces rather than success rate alone.",
+      "arxiv_id": "2612.02758v1",
+      "authors": [
+        "Samreen Anjum",
+        "Muhammad Saad",
+        "Ibrahim AbuAlhaol",
+        "Gwenael Poitau"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.DC"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.02758v1",
+      "published": "2026-12-02T04:55:07+08:00",
+      "score": 4,
+      "summary_zh": null,
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "updated": "2026-12-02T04:55:07+08:00"
+    },
     {
       "abs_url": "http://arxiv.org/abs/2612.02298v1",
       "abstract": "Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric knowledge rather than page content, thus producing plausible yet unsupported results. Furthermore, answer-only grading misses such failures in the execution process. Therefore, we address this with WebRelay, a plan-first, phrase-last synthesis framework that locks cross-site routes, deliverables, and trajectory-checkable requirements over a 517-site typed information-flow graph before a language model chooses entities and phrases goals, yielding 3,549 tasks. From this pool, we curate LH-LiveWeb, 100 human-audited live-web tasks across 100 distinct hosts with page-grounded, drift-tolerant answer keys, evaluated across artifact, process, and answer layers from recorded trajectories and screenshots. To unify execution, training, and evaluation, we develop BrowseHarness, an integrated browser infrastructure that pairs consistent live interaction with grounding gates filtering covert execution shortcuts from teacher trajectories. On LH-LiveWeb, seven frontier models achieve 45.0% to 70.0% strict success, averaging 56.7%, whereas answer-only grading overstates performance by 18 to 33 percentage points. Comparing four agent harnesses across the same five frontier models reveals a performance spread of nearly 20 points, with BrowseHarness ranking highest in mean delivery and performing on par with the best in strict success. Fine-tuning Qwen3.5-9B and Qwen3.5-27B solely on 733 verified WebRelay trajectories lifts strict success from 10.3% and 14.7% to 35.0% and 57.3%, placing the 27B model within the frontier range, and these gains transfer to three external web benchmarks.",
@@ -68,6 +159,27 @@
       "summary_zh": null,
       "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
       "updated": "2026-12-01T02:51:01+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2611.41874v2",
+      "abstract": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about a million-token document. Millie 2 streams model weights by predicting which experts a layer will use and favoring experts whose weights are already in RAM. We propose Residency-Biased Attention (RBA) for streaming attention data. Millie 2 uses an earlier layer's state to score a compact index of the full history, giving a bonus to blocks whose keys and values are already in RAM. The model fetches missing blocks while earlier layers compute. The destination layer then computes attention with the per-token keys and values of its selected blocks. To recover model quality, we keep the compressed weights fixed and train their shared scales under the same expert-selection constraints used on the phone. The resulting model scores close to its parent across reasoning, coding, instruction-following, and agentic benchmarks. We also evaluate browser and Android agents with model inference on the phones. These methods make it practical to run a large language model at long context on a phone even when its compressed weights and attention history together far exceed the phone's RAM. We release the model weights and inference code.",
+      "arxiv_id": "2611.41874v2",
+      "authors": [
+        "Ben Krause"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2611.41874v2",
+      "published": "2026-12-01T02:49:24+08:00",
+      "score": 1,
+      "summary_zh": null,
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "updated": "2026-12-03T02:11:20+08:00"
     },
     {
       "abs_url": "http://arxiv.org/abs/2611.41874v1",
@@ -5452,7 +5564,7 @@
       "updated": "2026-05-28T15:47:27+08:00"
     }
   ],
-  "report_date": "2026-12-03",
-  "run_paper_count": 6,
+  "report_date": "2026-12-04",
+  "run_paper_count": 7,
   "source_report_date": null
 }
