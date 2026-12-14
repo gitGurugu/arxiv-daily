@@ -8,8 +8,50 @@
   ],
   "days_back": 180,
   "fallback": false,
-  "paper_count": 209,
+  "paper_count": 210,
   "papers": [
+    {
+      "abs_url": "http://arxiv.org/abs/2612.18323v1",
+      "abstract": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness. The Harness coordinates knowledge-conditioned planning, stepwise action generation, and asynchronous memory compression, while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model parameters. To align training and deployment, we establish a Harness-aware data flywheel that collects real-device trajectories across more than 100 applications and continuously adapts training data to model and Harness updates. Our post-training pipeline combines decision-level offline RL, which optimizes the Operator using more than 150K training samples without additional application execution, with online RL, which jointly optimizes the Operator and Compressor through real-device rollouts on about 1.5K verifiable tasks across real applications and trace-grounded mock apps. To assess real-world capabilities and guide system evolution, we construct a user-oriented internal benchmark of 1,000 manually authored tasks across more than 80 applications, with multi-dimensional evaluation and structured failure analysis. Built on a 27B backbone, ColorGUI achieves success rates of 76.7% on our internal benchmark and 86.32% on the GUI-only split of MobileWorld without SOP assistance, outperforming all compared models and agents on both benchmarks. In a separate evaluation on 206 tasks selected through automated failure detection, SOP guidance improves success rate by 4.85 percentage points. Asynchronous dual-screenshot memory compression reduces mean step latency by 28.4%-50.2% over synchronous execution.",
+      "arxiv_id": "2612.18323v1",
+      "authors": [
+        "Teng Wang",
+        "Qiqiang Lin",
+        "Hongjiang Chen",
+        "Jinxiang Xia",
+        "Jiamu Zhou",
+        "Xiaoyun Mo",
+        "Junjie Wu",
+        "Jiaye Wang",
+        "Yingyun Cui",
+        "Heyuan Huang",
+        "Jihong Wang",
+        "Xiangmou Qu",
+        "Jiaxin Yin",
+        "Mingzhi Wang",
+        "Jiadeng Huang",
+        "Yin Zhao",
+        "Haoyu Zhang",
+        "Weiwen Liu",
+        "Zhuosheng Zhang",
+        "Weinan Zhang",
+        "Xingyu Lou",
+        "Jun Wang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.18323v1",
+      "published": "2026-12-11T18:50:41+08:00",
+      "score": 9,
+      "summary_zh": null,
+      "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+      "updated": "2026-12-11T18:50:41+08:00"
+    },
     {
       "abs_url": "http://arxiv.org/abs/2612.16433v1",
       "abstract": "Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so scores cannot tell when costly screenshots beat text. A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time suffices. Auditing 5,152 tasks across 14 benchmarks, we find that every visual item outside MemU-Bench can be reopened; even within MemU-Bench, none of its five unrecoverable visual tasks keeps a pixel advantage over frontier task-blind captions. Still, a published screenshot memory (DualMem) beats captions on AndroTMem. We show this gain reflects trajectory context rather than item pixels, with annotated earlier screens adding nothing over nearby steps. By contrast, on our paired suite of unrecoverable visual items, drawn or photographed, screenshots far outscore optical character recognition (OCR) and unrelated screens, and DualMem's retrieved screenshots overtake captions on visual items. Task-blind captions fail on subtle differences unless frontier models list measurable attributes, and once the source screen shows 12 products, even detailed frontier captions costing more tokens than the screenshot trail it by about 20 points for frontier and open readers alike. The lead over OCR holds for live agents in an Android emulator. Testing pixel memory requires unrecoverable visual items on realistically dense screens, revealed as relevant only off screen, with OCR, attribute-listing caption, and neighbour controls.",
@@ -5836,7 +5878,7 @@
       "updated": "2026-05-28T15:47:27+08:00"
     }
   ],
-  "report_date": "2026-12-13",
-  "run_paper_count": 8,
+  "report_date": "2026-12-14",
+  "run_paper_count": 7,
   "source_report_date": null
 }
