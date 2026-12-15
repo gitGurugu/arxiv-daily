@@ -8,8 +8,33 @@
   ],
   "days_back": 180,
   "fallback": false,
-  "paper_count": 210,
+  "paper_count": 212,
   "papers": [
+    {
+      "abs_url": "http://arxiv.org/abs/2612.20095v1",
+      "abstract": "Mobile GUI agents now navigate confidently across apps, but a capability one level above navigation remains unmeasured: once at the right screens, do they use the information there in a way that reflects the user's preferences? We call this preference-conditioned selective information use: inferring preferences from indirect on-device signals and acting only on the information they make relevant. We introduce PrefGUI-Bench, an offline benchmark that isolates it. Each task pairs user logs that carry preferences only through behavior, a cross-app trajectory ending at a single messaging step, and per-source atomic-fact supervision labelling each fact as to-be-used or to-be-ignored. The agent composes one outbound message, scored for precision over preference-aligned content and recall over the substance it should report. An automated pipeline exploiting the asymmetry between forward generation and backward inference scales the benchmark to over 1,800 tasks across 661 personas. Across seven mobile-capable models, the best precision is only 49.9% and recall 18.8% despite near-saturated type-action accuracy: knowing where to type is largely solved; knowing what to type is not.",
+      "arxiv_id": "2612.20095v1",
+      "authors": [
+        "Hannuo Zhang",
+        "Zhixiang Chi",
+        "Seyed Mehdi Ayyoubzadeh",
+        "Yuanhao Yu",
+        "Yang Wang",
+        "Xinxin Zuo"
+      ],
+      "categories": [
+        "cs.AI"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.20095v1",
+      "published": "2026-12-13T00:19:32+08:00",
+      "score": 13,
+      "summary_zh": null,
+      "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
+      "updated": "2026-12-13T00:19:32+08:00"
+    },
     {
       "abs_url": "http://arxiv.org/abs/2612.18323v1",
       "abstract": "Building reliable mobile GUI agents for real-world deployment requires not only strong model capabilities but also continuous adaptation to evolving application environments and execution requirements. We present ColorGUI, a production-oriented mobile GUI agent system built on the co-evolution of the model and Harness. The Harness coordinates knowledge-conditioned planning, stepwise action generation, and asynchronous memory compression, while automated failure-driven knowledge evolution improves task execution through validated standard operating procedures (SOPs) without updating model parameters. To align training and deployment, we establish a Harness-aware data flywheel that collects real-device trajectories across more than 100 applications and continuously adapts training data to model and Harness updates. Our post-training pipeline combines decision-level offline RL, which optimizes the Operator using more than 150K training samples without additional application execution, with online RL, which jointly optimizes the Operator and Compressor through real-device rollouts on about 1.5K verifiable tasks across real applications and trace-grounded mock apps. To assess real-world capabilities and guide system evolution, we construct a user-oriented internal benchmark of 1,000 manually authored tasks across more than 80 applications, with multi-dimensional evaluation and structured failure analysis. Built on a 27B backbone, ColorGUI achieves success rates of 76.7% on our internal benchmark and 86.32% on the GUI-only split of MobileWorld without SOP assistance, outperforming all compared models and agents on both benchmarks. In a separate evaluation on 206 tasks selected through automated failure detection, SOP guidance improves success rate by 4.85 percentage points. Asynchronous dual-screenshot memory compression reduces mean step latency by 28.4%-50.2% over synchronous execution.",
@@ -51,6 +76,33 @@
       "summary_zh": null,
       "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
       "updated": "2026-12-11T18:50:41+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.16433v2",
+      "abstract": "Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so their scores cannot tell when costly screenshots beat text. A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time suffices. Auditing 5,152 tasks across 14 benchmarks, we find that every visual item outside MemU-Bench can be reopened, and frontier task-blind captions remove the pixel advantage from MemU-Bench's five remaining candidates. Still, a published screenshot memory (DualMem) beats captions on the Android benchmark AndroTMem; we trace this gain to trajectory context, as the source screens AndroTMem annotates add nothing over nearby steps. By contrast, on our paired suite of unrecoverable drawn and photographed items, screenshots far outscore optical character recognition (OCR) on visual items, in replay and for live agents in an Android emulator, and DualMem's retrieved screenshots overtake captions. On screens of 12 products, even frontier captions written to tell look-alikes apart, costing more tokens than the screenshot, trail it by about 20 points, whether a frontier or an open model reads them. Testing pixel memory therefore requires unrecoverable visual items revealed only off screen, on realistically dense screens, with paired text items and OCR, caption and neighbour controls.",
+      "arxiv_id": "2612.16433v2",
+      "authors": [
+        "Jiaxuan Luo",
+        "Xiangxi Shi",
+        "Yingxin Jia",
+        "Wenqi Zheng",
+        "Yuanyuan Tan",
+        "Fiona Gu"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.16433v2",
+      "published": "2026-12-10T17:37:13+08:00",
+      "score": 11,
+      "summary_zh": null,
+      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "updated": "2026-12-14T09:23:12+08:00"
     },
     {
       "abs_url": "http://arxiv.org/abs/2612.16433v1",
@@ -5878,7 +5930,7 @@
       "updated": "2026-05-28T15:47:27+08:00"
     }
   ],
-  "report_date": "2026-12-14",
-  "run_paper_count": 7,
+  "report_date": "2026-12-16",
+  "run_paper_count": 8,
   "source_report_date": null
 }
