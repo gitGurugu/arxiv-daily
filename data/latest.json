@@ -8,8 +8,33 @@
   ],
   "days_back": 180,
   "fallback": false,
-  "paper_count": 217,
+  "paper_count": 218,
   "papers": [
+    {
+      "abs_url": "http://arxiv.org/abs/2612.30111v1",
+      "abstract": "Smartphones can be used to report potholes, street damage, waste and faulty infrastructure. However, authorities must validate reports and filter false or unrelated complaints. CiviTrace AI is a web and Android based application using multi-step evidence verification. It detects faces and screens in reported images. A CLIP-based scene gate identifies report categories, and issue specific YOLOv8 models detect reported issues. Evidence scores assess prediction confidence. Reports requiring manual investigation are flagged using trust scores based on 7 visual and contextual pieces of evidence. SHA-256 and perceptual hashing check duplicates, while SIFT and RANSAC verify images that may show the same issue. CIVIA is an AI based civic chatbot using intent recognition and retrieval-augmented generation (RAG) to provide city information. Intent recognition was evaluated with 42 questions in a fresh test and 60 in a test set across 16 distinct intents. Correct responses were given for 67% and 68% of questions, respectively. CIVIA identified 7 out of 8 off topic questions in the fresh test and 10 of 10 in the test set. In 20 RAG queries, the most relevant passage was ranked first 87% of the time and in the top 3 in all cases, with a mean reciprocal rank of 0.93. No passage was retrieved for out of scope topics. Using public datasets, vision model mAP50 scores were 0.895 for manholes, 0.839 for flooding, 0.835 for water leaks and 0.830 for waste. The broken traffic lights model had a mAP50 of 0.566. Road damage scores varied from 0.248 to 0.627. For road cracks, precision was 0.862 and recall was 0.065. Finetuning the manhole model with 640 input resolution increased its mAP50 from 0.822 to 0.895. These results show an end-to-end system composed of computer vision, evidence verification, civic chatbot and retrieval models. More extensive testing in civic environments is required.",
+      "arxiv_id": "2612.30111v1",
+      "authors": [
+        "Mariatherasa V",
+        "Reshmi G",
+        "Mohamed Nifras S S",
+        "Poovarasan K",
+        "Punith Kumar K",
+        "Pragatheesvar A"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.30111v1",
+      "published": "2026-12-18T14:05:11+08:00",
+      "score": 1,
+      "summary_zh": null,
+      "title": "CiviTrace AI: Coarse-to-Fine Evidence Verification for Citizen Civic-Issue Reporting",
+      "updated": "2026-12-18T14:05:11+08:00"
+    },
     {
       "abs_url": "http://arxiv.org/abs/2612.28910v1",
       "abstract": "GUI agents trained on large corpora of mobile trajectories can solve diverse user tasks, yet adapting them to a specific application without increasing inference latency remains challenging. Exploring the application offline, storing application-specific knowledge, and retrieving relevant experience during navigation offers a promising solution, raising a key question: which previously observed screen should the agent retrieve next? We show that neither visual similarity nor goal progress alone suffices. Visually distinct screens may support equivalent useful actions for a task, whereas states at equal distance from the goal may require different next actions. We formulate application-memory retrieval as goal-conditioned graph localization: given the current screenshot and user goal, retrieve an explored graph state that guides the agent's next decision. For each goal, states are grouped by the optimal actions they support and the goal-directed continuations those actions reach. These functional relationships supervise \\(\\textbf{GCFSim},\\) a lightweight goal-conditioned visual--language representation \\(z_θ(S,g)\\). Although graph structure builds training supervision for a target application, inference computes retrieval scores solely from the current screenshot and goal, without graph traversal or extra VLM calls. We evaluate GCFSim on a new cross-platform corpus spanning 49 Android and HarmonyOS apps (7,903 UI states, 39,154 transitions, and 36,351 generated intents), with code and data to be released publicly. Functional supervision outperforms visual similarity, shortest-path distance, and goal-conditioned value or Q representations, demonstrating that effective retrieval depends on whether states share the same functional role rather than visual resemblance or equal goal progress.",
@@ -6062,7 +6087,7 @@
       "updated": "2026-05-28T15:47:27+08:00"
     }
   ],
-  "report_date": "2026-12-20",
-  "run_paper_count": 10,
+  "report_date": "2026-12-21",
+  "run_paper_count": 8,
   "source_report_date": null
 }
