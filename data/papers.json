@@ -8,8 +8,60 @@
   ],
   "days_back": 180,
   "fallback": false,
-  "paper_count": 225,
+  "paper_count": 227,
   "papers": [
+    {
+      "abs_url": "http://arxiv.org/abs/2612.46670v1",
+      "abstract": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple structure and content prediction using two heads of a single lightweight, action-conditioned graph neural network (GNN). A structural head labels each existing node as kept, modified, or deleted (which elements change), and a parallel, non-autoregressive content head predicts the updated attributes of modified nodes (what they become). Without language model fine-tuning, our GNN achieves a structural F1 of 0.843 on RLVR-World, close to the 0.847 achieved by a generative expert fine-tuned with reinforcement learning. On the same inputs, median latency per action is 16.1 ms for our GNN to locate changes and 2.92 s for the expert to generate edits, a roughly 180-fold difference. In a matched ablation with the same GNN backbone, separating change localization from attribute prediction raises mean full F1 from 0.591 to 0.612. These results show that separating change localization from content prediction enables web agents to efficiently compare multiple candidate actions. We release our code at https://github.com/theignorantt/WebGNN.",
+      "arxiv_id": "2612.46670v1",
+      "authors": [
+        "Jiayuan Zhang",
+        "Zhangcheng Wang",
+        "Kaiquan Chen",
+        "Juncheng Hu",
+        "Zhenji Li",
+        "Guotao Liang",
+        "Rijie Zeng",
+        "Jing Zhang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.46670v1",
+      "published": "2026-12-29T22:22:38+08:00",
+      "score": 3,
+      "summary_zh": null,
+      "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+      "updated": "2026-12-29T22:22:38+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.45946v1",
+      "abstract": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands. We propose EmbleMR, a gaze-gesture multimodal interaction technique that uses gaze to select a target object and hand gestures to specify an action. Through a gesture elicitation study, we derived a user-defined gesture vocabulary for 11 referents and then implemented an open-source pipeline on Android XR that supports a selected, representative set of seven of them. In a user study comparing EmbleMR with UI and voice-based baselines, EmbleMR was the fastest overall and was never significantly slower than UI. Subjective user experience diverged by action: gestures were favored for tasks including follow-up manipulation or multiple targets; UI for simple single-step tasks; Voice+Gaze for open-ended queries. We use these quantitative and qualitative results to derive design guidelines for object-centric interaction in MR.",
+      "arxiv_id": "2612.45946v1",
+      "authors": [
+        "Gangtae Park",
+        "Juyoung Lee",
+        "Hyunyoung Han",
+        "Jieun Han",
+        "Ian Oakley"
+      ],
+      "categories": [
+        "cs.HC"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.45946v1",
+      "published": "2026-12-29T12:58:44+08:00",
+      "score": 1,
+      "summary_zh": null,
+      "title": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
+      "updated": "2026-12-29T12:58:44+08:00"
+    },
     {
       "abs_url": "http://arxiv.org/abs/2612.41603v1",
       "abstract": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time factor and RAM, not accuracy alone; quantization and thread-count tuning for the actual chip a pipeline will run on; and routing identity decisions to a cheap, purpose-built classifier instead of an LLM. Each technique is explained from first principles and supported by two kinds of evidence: published research on speech enhancement, quantization, and small-model behavior, and real measurements from an end-to-end CPU-only pipeline (CPUTalks, built for a personal memory-capture application, Hemory), most of them measured on a mid-range Android phone and one (speaker verification) on x86 server hardware pending an on-device timing pass. Where the two disagree, or where a technique's benefit is still unverified on real (not simulated) conditions, this guide says so directly.",
@@ -6267,7 +6319,7 @@
       "updated": "2026-05-28T15:47:27+08:00"
     }
   ],
-  "report_date": "2026-12-29",
-  "run_paper_count": 6,
+  "report_date": "2026-12-30",
+  "run_paper_count": 5,
   "source_report_date": null
 }
