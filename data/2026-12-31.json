@@ -1,0 +1,180 @@
+{
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.HC",
+    "cs.CV"
+  ],
+  "days_back": 180,
+  "fallback": false,
+  "paper_count": 6,
+  "papers": [
+    {
+      "abs_url": "http://arxiv.org/abs/2612.48089v1",
+      "abstract": "Large vision-language models (LVLMs) perform well on long-horizon GUI tasks, but their high inference costs make small VLMs (SVLMs) attractive for cost-effective local deployment despite a substantial capability gap. Group Relative Policy Optimization (GRPO) is a widely used RL algorithm for improving SVLMs, yet its binary outcome rewards provide no intermediate progress signal across trajectories and its uniform advantages lead to semantically-blind credit assignment within each trajectory. We propose PAGE, an RL training method built on automatic progress reward construction and hierarchical advantage computation. The former derives structured evaluation criteria from successful trajectories through iterative extraction and produces stable continuous progress rewards through multi-round aggregation, while the latter combines progress-based inter-rollout advantages with intra-rollout subtask-level advantages obtained through LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, PAGE achieves a 79.3% average success rate with an 8B SVLM, a 16.0 pp gain over the GRPO baseline, and competitive performance against the evaluated closed-source LVLMs.",
+      "arxiv_id": "2612.48089v1",
+      "authors": [
+        "Qingliang Zhang",
+        "Yongqian Sun",
+        "Yuanhong Cai",
+        "Xiaohui Nie",
+        "Jiaju Wang",
+        "Yu Luo",
+        "Jiamin Jiang",
+        "Zhekang Chen",
+        "Yaozheng Fang",
+        "Meng Wang",
+        "Chaobo Xian",
+        "Peng Li",
+        "Dan Pei"
+      ],
+      "categories": [
+        "cs.LG"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.48089v1",
+      "published": "2026-12-30T17:31:40+08:00",
+      "score": 7,
+      "summary_zh": null,
+      "title": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+      "updated": "2026-12-30T17:31:40+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.46670v1",
+      "abstract": "A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple structure and content prediction using two heads of a single lightweight, action-conditioned graph neural network (GNN). A structural head labels each existing node as kept, modified, or deleted (which elements change), and a parallel, non-autoregressive content head predicts the updated attributes of modified nodes (what they become). Without language model fine-tuning, our GNN achieves a structural F1 of 0.843 on RLVR-World, close to the 0.847 achieved by a generative expert fine-tuned with reinforcement learning. On the same inputs, median latency per action is 16.1 ms for our GNN to locate changes and 2.92 s for the expert to generate edits, a roughly 180-fold difference. In a matched ablation with the same GNN backbone, separating change localization from attribute prediction raises mean full F1 from 0.591 to 0.612. These results show that separating change localization from content prediction enables web agents to efficiently compare multiple candidate actions. We release our code at https://github.com/theignorantt/WebGNN.",
+      "arxiv_id": "2612.46670v1",
+      "authors": [
+        "Jiayuan Zhang",
+        "Zhangcheng Wang",
+        "Kaiquan Chen",
+        "Juncheng Hu",
+        "Zhenji Li",
+        "Guotao Liang",
+        "Rijie Zeng",
+        "Jing Zhang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.46670v1",
+      "published": "2026-12-29T22:22:38+08:00",
+      "score": 3,
+      "summary_zh": null,
+      "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+      "updated": "2026-12-29T22:22:38+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.45946v1",
+      "abstract": "Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies on object-anchored GUIs and voice commands. We propose EmbleMR, a gaze-gesture multimodal interaction technique that uses gaze to select a target object and hand gestures to specify an action. Through a gesture elicitation study, we derived a user-defined gesture vocabulary for 11 referents and then implemented an open-source pipeline on Android XR that supports a selected, representative set of seven of them. In a user study comparing EmbleMR with UI and voice-based baselines, EmbleMR was the fastest overall and was never significantly slower than UI. Subjective user experience diverged by action: gestures were favored for tasks including follow-up manipulation or multiple targets; UI for simple single-step tasks; Voice+Gaze for open-ended queries. We use these quantitative and qualitative results to derive design guidelines for object-centric interaction in MR.",
+      "arxiv_id": "2612.45946v1",
+      "authors": [
+        "Gangtae Park",
+        "Juyoung Lee",
+        "Hyunyoung Han",
+        "Jieun Han",
+        "Ian Oakley"
+      ],
+      "categories": [
+        "cs.HC"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.45946v1",
+      "published": "2026-12-29T12:58:44+08:00",
+      "score": 1,
+      "summary_zh": null,
+      "title": "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
+      "updated": "2026-12-29T12:58:44+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.41603v1",
+      "abstract": "Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time factor and RAM, not accuracy alone; quantization and thread-count tuning for the actual chip a pipeline will run on; and routing identity decisions to a cheap, purpose-built classifier instead of an LLM. Each technique is explained from first principles and supported by two kinds of evidence: published research on speech enhancement, quantization, and small-model behavior, and real measurements from an end-to-end CPU-only pipeline (CPUTalks, built for a personal memory-capture application, Hemory), most of them measured on a mid-range Android phone and one (speaker verification) on x86 server hardware pending an on-device timing pass. Where the two disagree, or where a technique's benefit is still unverified on real (not simulated) conditions, this guide says so directly.",
+      "arxiv_id": "2612.41603v1",
+      "authors": [
+        "Ayush Vyas",
+        "Sagar Tamang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.AR",
+        "cs.SD"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.41603v1",
+      "published": "2026-12-25T08:00:25+08:00",
+      "score": 1,
+      "summary_zh": null,
+      "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "updated": "2026-12-25T08:00:25+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.43759v1",
+      "abstract": "Laboratory protocols specify what should happen, but the evidence of what happened is often split across video recordings, instrument logs and experimental readouts. Here we introduce LabWM, a physical AI platform that links these records to instrument control and robotic manipulation. Instrument telemetry and standard operating procedures ground the Lab Ontology in recorded events. Multimodal recordings and telemetry capture the laboratory scene, hand and object motion, and instrument state in a dynamic 4D world model. Agents act through LabWM-IDE, which combines instrument computer use and sim-to-real robotic manipulation. We evaluated LabWM on two public reconstruction benchmarks, 153 tasks spanning instrument software and simulated manipulation, and an end-to-end PCR workflow on laboratory hardware. LabWM reduced furniture reconstruction error by 10.8% versus single-pass GPT-6.3 Astra on HARMONY300 and hand-object motion deviation by 79.5% versus HOPformer on ARCTIC. Across 104 instrument software tasks, LabWM-IDE raised mean scores by 8.26 points for GPT-6.2 Astra and 15.39 points for Qwen 3.8 27B while reducing GPT-6.2 Astra's mean cost per task by 20.5%. Practice raised GPT-6.3 Astra's success rate from 73.5% to 77.6% across 49 simulated manipulation tasks, four refined skills transferred to laboratory hardware, and simulator calibration reduced median absolute peak-force error by 90.4% in replay experiments. Finally, LabWM autonomously performed PCR and gel electrophoresis starting from prepared tubes, reducing human hands-on time from 49 minutes to zero and producing bands near the expected 700 bp position in both sample lanes, consistent with manual execution.",
+      "arxiv_id": "2612.43759v1",
+      "authors": [
+        "Kaize Wu",
+        "Binxu Li",
+        "Kelsey Fu",
+        "Runchuan \"Ricky\" Feng",
+        "Di Yin",
+        "Junze Zhang",
+        "Brian Chang",
+        "Peiqi Liu",
+        "Yu Long",
+        "Ming Yin",
+        "Shilong Liu",
+        "Xu Kuang",
+        "Le Cong",
+        "Mengdi Wang"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.43759v1",
+      "published": "2026-12-25T02:58:46+08:00",
+      "score": 1,
+      "summary_zh": null,
+      "title": "The Laboratory as a World Model: An Agentic Physical AI Platform for Science",
+      "updated": "2026-12-25T02:58:46+08:00"
+    },
+    {
+      "abs_url": "http://arxiv.org/abs/2612.39825v1",
+      "abstract": "AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls on its write path: it stores raw turns, resolves relative dates with rules, reranks retrieved turns with a cross-encoder, and answers with one call of a 1.7B reader. It runs end to end on an Android phone, an iPhone and a Raspberry Pi 5. It is far cheaper than memory written by a local LLM and, at a small reader with full evidence, not shown to be less accurate. A new turn is searchable moments after it arrives, even while the phone is answering, and storing a session costs a few joules, a fraction of what three published LLM writers cost on the same phone. On LoCoMo and a held-out benchmark, HandyMem outperforms at least nine of eleven local configurations of published systems, and still most even when they get its date resolver, a key component.",
+      "arxiv_id": "2612.39825v1",
+      "authors": [
+        "Jiayi Chen",
+        "Guiling Wang"
+      ],
+      "categories": [
+        "cs.CL"
+      ],
+      "matched_topics": [
+        "GUI Agent Memory"
+      ],
+      "pdf_url": "https://arxiv.org/pdf/2612.39825v1",
+      "published": "2026-12-24T03:05:42+08:00",
+      "score": 3,
+      "summary_zh": null,
+      "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+      "updated": "2026-12-24T03:05:42+08:00"
+    }
+  ],
+  "report_date": "2026-12-31",
+  "run_paper_count": 6,
+  "source_report_date": null
+}
